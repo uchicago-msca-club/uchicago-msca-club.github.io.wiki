@@ -1,6 +1,6 @@
 ![logo](https://github.com/uchicago-msca-club/uchicago-msca-club.github.io/blob/master/img/logo/mscacc_logos.jpg)
 
-Welcome to the** Master of Science in Analytics Club! **
+Welcome to the ** Master of Science in Analytics Club! **
 
 [Insert mission here]
 

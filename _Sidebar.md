@@ -1,4 +1,4 @@
-* ### __[[Home]]__
+* ### [Home](https://github.com/uchicago-msca-club/uchicago-msca-club.github.io/wiki)
 
 * ### __[[Board members]]__
 

@@ -6,7 +6,6 @@ Welcome to the** Master of Science in Analytics Club! **
 
 We provide resources that enable all members to sharpen their skill set in statistics, machine learning, and programming.
 
-If you have any suggestions, feel free to email any of our chairs - 
-* Terry Wang
-* [Srihari Seshadri](http://www.linkedin.com/in/srihari-seshadri)
-* Giridhar Ravindran 
+If you have any suggestions or content you wish to add, feel free to email any of our chairs - 
+* Terry Wang - tywang@uchicago.edu
+* [Srihari Seshadri](http://www.linkedin.com/in/srihari-seshadri) - sriharis@uchicago.edu

@@ -1,0 +1,1 @@
+Master of Science in Analytics Club at the University of Chicago

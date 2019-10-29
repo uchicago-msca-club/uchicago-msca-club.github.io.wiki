@@ -12,3 +12,9 @@ Here are a list of free course-ware that can help people hit the ground running 
 **Programming**
 * [Introduction to R](https://www.datacamp.com/courses/free-introduction-to-r)
 * [Introduction to Python for Data Science](https://www.datacamp.com/courses/intro-to-python-for-data-science)
+
+**Slides for sessions**
+
+The link below has the slides. It's a running document and will be continuously updated.
+
+https://drive.google.com/file/d/1QThsKjAjUJJEpumGKBA5jjS0TP8OHhDL/view

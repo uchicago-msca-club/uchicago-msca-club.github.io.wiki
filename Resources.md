@@ -10,8 +10,8 @@ Here are a list of free course-ware that can help people hit the ground running 
 * [Gilbert Strang's Linear Algebra](https://ocw.mit.edu/courses/mathematics/18-06-linear-algebra-spring-2010/)
  
 **Programming**
-* [Introduction to R](https://www.datacamp.com/courses/free-introduction-to-r)
-* [Introduction to Python for Data Science](https://www.datacamp.com/courses/intro-to-python-for-data-science)
+* [Data Science foundations in R](https://www.coursera.org/specializations/data-science-foundations-r)
+* [Python for Data Science](https://www.coursera.org/learn/python-data-analysis?specialization=data-science-python)
 
 **Slides for sessions**
 

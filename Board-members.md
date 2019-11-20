@@ -10,6 +10,7 @@
 | VP Communications | [**John Lee**](https://www.linkedin.com/in/jl5892389621)                 | _jlee82@uchicago.edu_      |
 | VP Alumni outreach | [**Giridhar Ravindran**](https://www.linkedin.com/in/giridhar-ravindran)                 | _giridhar@uchicago.edu_      |
 | VP Alumni outreach | [**Shree Kandoi**](https://www.linkedin.com/in/shreevardhan-kandoi-84a04965/)                 | _skandoi@uchicago.edu_      |
-
+| VP | [**James Wan**](https://ca.linkedin.com/in/yiyan-james-wan-cpa-ca-11903248)                 | _wanyiyan@uchicago.edu_      |
+| VP | [**Stephen Stark**](https://www.linkedin.com/in/stephenlstark/)                 | _stephenstark@uchicago.edu_      |
 
 

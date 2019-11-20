@@ -1,6 +1,6 @@
 ![logo](https://github.com/uchicago-msca-club/uchicago-msca-club.github.io/blob/master/img/logo/mscacc_logos.jpg)
 
-| Role | Name | LinkedIn                                                       | Email                            |
+| Role | Name / LinkedIn                                                       | Email                            |
 |------|----------------------------------------------------------------|----------------------------------|
 | Co-President | [**Terry Wang**](https://www.linkedin.com/) | _tywang@uchicago.edu_ |
 | Co-President | [**Daniela Matinho**](https://www.linkedin.com/in/danielamatinho)                 | _danielamatinho@uchicago.edu_      |

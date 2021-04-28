@@ -2,7 +2,7 @@
 
 | Role | Name / LinkedIn                                                       | Email                            |
 |------|----------------------------------------------------------------|----------------------------------|
-| Co-President | [**Terry Wang**](https://www.linkedin.com/) | _tywang@uchicago.edu_ |
+| Co-President | [**Amro Shanshal**](https://www.linkedin.com/in/amroshanshal/) | _ashanshal@uchicago.edu_ |
 | Co-President | [**Daniela Matinho**](https://www.linkedin.com/in/danielamatinho)                 | _danielamatinho@uchicago.edu_      |
 | VP Secretary | [**Yuling Gu**](https://www.linkedin.com/in/yuling-gu-b61614104/)                 | _yuling@uchicago.edu_      |
 | VP Data Challenge | [**Srihari Seshadri**](http://www.linkedin.com/in/srihari-seshadri)                 | _sriharis@uchicago.edu_      |

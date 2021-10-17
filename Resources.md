@@ -1,4 +1,4 @@
-![logo](https://github.com/uchicago-msca-club/uchicago-msca-club.github.io/blob/master/img/logo/mscacc_logos.jpg)
+![logo](https://github.com/uchicago-msca-club/uchicago-msca-club.github.io/blob/master/img/logo/Screen%20Shot%202021-10-07%20at%203.25.12%20PM.png)
 
 Here are a list of free course-ware that can help people hit the ground running when they join the program! 
 
@@ -12,9 +12,3 @@ Here are a list of free course-ware that can help people hit the ground running 
 **Programming**
 * [Data Science foundations in R](https://www.coursera.org/specializations/data-science-foundations-r)
 * [Python for Data Science](https://www.coursera.org/learn/python-data-analysis?specialization=data-science-python)
-
-**Slides for sessions**
-
-The link below has the slides. It's a running document and will be continuously updated.
-
-https://drive.google.com/file/d/1QThsKjAjUJJEpumGKBA5jjS0TP8OHhDL/view

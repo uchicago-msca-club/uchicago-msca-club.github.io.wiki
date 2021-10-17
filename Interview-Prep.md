@@ -1,4 +1,4 @@
-![logo](https://github.com/uchicago-msca-club/uchicago-msca-club.github.io/blob/master/img/logo/mscacc_logos.jpg)
+![logo](https://github.com/uchicago-msca-club/uchicago-msca-club.github.io/blob/master/img/logo/Screen%20Shot%202021-10-07%20at%203.25.12%20PM.png)
 
 Here are some curated links for preparing for data science interviews.
 

@@ -1,1 +1,1 @@
-If you have any questions or comments, please feel free to email us at msca.consulting@gmail.com. We would love to hear from you!
+If you have any questions or comments, please feel free to email us at datascience.proclub@gmail.com. We would love to hear from you!
